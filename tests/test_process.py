@@ -43,6 +43,10 @@ def test_short_named_secret_is_redacted():
     assert redact("value=abcde", {"API_KEY": "abcde"}) == "value=[REDACTED]"
 
 
+def test_trivial_four_char_env_value_does_not_corrupt_prose():
+    assert redact("new root cause", {"MYSQL_ROOT_PASSWORD": "root"}) == "new root cause"
+
+
 def test_artifact_redaction_honors_cancel_without_replacing_source(tmp_path: Path):
     secret = "redaction-cancel-secret"
     artifact = tmp_path / "final.txt"

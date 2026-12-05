@@ -46,7 +46,7 @@ def _termination_reason(reason: str) -> str:
 def secret_values(environment: dict[str, str] | None = None) -> tuple[str, ...]:
     environment = environment if environment is not None else os.environ
     return tuple(sorted({value for name, value in environment.items()
-                         if value and len(value) >= 3 and
+                         if value and len(value) >= 5 and
                          any(part in name.upper() for part in _SECRET_NAMES)},
                         key=len, reverse=True))
 
