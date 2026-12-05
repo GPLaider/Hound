@@ -729,6 +729,7 @@ class ManagedProcess:
         else:
             record = {"timestamp": utc_now(), "reason": _termination_reason(reason),
                       "hound_pid": os.getpid(), "target_pid": self.process.pid,
+                      "target_ppid": os.getpid(),
                       "method": "posix_process_group"}
             atomic_json(self.artifact_dir / "termination.json", record)
             try:

@@ -4,7 +4,7 @@ Hound keeps one Codex Writer working until machine checks and an independent Ver
 
 ## Install
 
-Requires Python 3.11+ and an authenticated `codex` CLI. AgentFlow is optional and used only for a qualified parallel Pack or an explicit backend override.
+Requires Python 3.11+ and an authenticated `codex` CLI. [AgentFlow](https://github.com/agentenv/agentflow) is optional and used only for a qualified parallel Pack or an explicit backend override.
 
 ```text
 python -m pip install -e .
@@ -93,3 +93,7 @@ Installation defaults to the user-wide `~/.agents/skills/hounds/SKILL.md`; `--pr
 - Semantic judging is best-effort; deterministic scoring remains authoritative when Judge output is missing or invalid.
 
 See [architecture](docs/architecture.md), [state machine](docs/state-machine.md), [Pack policy](docs/pack-culling.md), [reference audit](docs/reference-audit.md), and the [current completion audit](docs/completion-audit.md).
+
+## License & attribution
+
+Hound is licensed under the [MIT License](LICENSE). It is a clean-room implementation informed by [LazyCodex](https://github.com/code-yeongyu/lazycodex) (MIT), [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (`SUL-1.0`), and [AgentFlow](https://github.com/agentenv/agentflow) (MIT); no source files were copied from those projects. See [NOTICE.md](NOTICE.md) for exact commit references and copyright notices.
