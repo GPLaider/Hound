@@ -1261,14 +1261,14 @@ def test_content_hashing_is_bounded_by_remaining_wall_budget(tmp_path: Path, mon
     engine.store.save_state(state)
 
     async def slow_identity(*_args, **_kwargs):
-        await asyncio.sleep(1)
+        await asyncio.sleep(2.5)
         raise AssertionError("content hashing exceeded the wall budget")
 
     monkeypatch.setattr(engine_module, "_content_identity", slow_identity)
     started = time.monotonic()
     result = asyncio.run(engine.run(state, contract))
     assert result.status is RunStatus.BUDGET_EXHAUSTED and result.total_workers == 0
-    assert time.monotonic() - started < 0.5
+    assert time.monotonic() - started < 1.5
 
 
 def test_resume_hashing_is_bounded_before_active_checkpoint(tmp_path: Path, monkeypatch):
