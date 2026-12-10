@@ -1,11 +1,10 @@
 # Reference audit
 
-Audited 2026-08-22 from read-only clones:
+Audited 2026-08-22 from read-only upstream clones:
 
-- LazyCodex `10f95587d3aeacf208cc1fee88a91315962d31e8`, MIT
-- pinned oh-my-openagent submodule `65715d1c2c35e27ccf2195ef688b0909dddb403c`, Sustainable Use License 1.0 (`SUL-1.0`)
-- AgentFlow `ac59fa429b9dd0067933e1cb14b560fa32363be3`, MIT
-- installed AgentFlow `0.1.0` under `%USERPROFILE%\.agentflow` (read-only)
+- [LazyCodex](https://github.com/code-yeongyu/lazycodex) `10f95587d3aeacf208cc1fee88a91315962d31e8` (MIT)
+- [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) submodule `65715d1c2c35e27ccf2195ef688b0909dddb403c` (Sustainable Use License 1.0 / `SUL-1.0`)
+- [AgentFlow](https://github.com/agentenv/agentflow) `ac59fa429b9dd0067933e1cb14b560fa32363be3` (MIT) and external CLI `0.1.0`
 
 | Feature | LazyCodex / core | AgentFlow | Hound | Lightweight form |
 |---|---|---|---|---|
